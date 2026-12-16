@@ -4,9 +4,9 @@
 class Cocheck < Formula
   desc "Shows what AI agents changed in your files, step by step"
   homepage "https://github.com/cocheck-ai/cocheck"
-  url "https://registry.npmjs.org/cocheck/-/cocheck-0.4.1.tgz"
-  sha256 "871837b87608a14187ecbca0ef32512a2bc5f6851b7b144877f6de1f68ee5374"
-  license "MIT"
+  url "https://registry.npmjs.org/cocheck/-/cocheck-0.4.2.tgz"
+  sha256 "5f8a752573f9e460f2c759da5ff8c2e125ce5b389f51ce8d869d23931cf17ceb"
+  license "AGPL-3.0-only"
 
   depends_on :macos
   depends_on "node"
